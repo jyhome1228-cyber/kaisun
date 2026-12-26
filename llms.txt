@@ -1,0 +1,29 @@
+# KAISUNCELL · 카이선셀
+
+> Ncs-CLRX 수용성 바이오 소재 기술 기반 전문 두피·피부 케어 제품과 연구 솔루션.
+
+Official website: https://kaisuncell.com/
+
+## Official source pages
+- [기술](https://kaisuncell.com/technology/)
+- [연구](https://kaisuncell.com/research/)
+- [브랜드](https://kaisuncell.com/brands/)
+- [전문 케어 솔루션](https://kaisuncell.com/solutions/)
+- [English](https://kaisuncell.com/en/)
+- [中文](https://kaisuncell.com/zh/)
+- [문의](https://kaisuncell.com/contact/)
+
+## Questions and source-based answers
+- Q: 카이선셀은 어떤 기술을 연구하나요?
+  A: 공식 사이트는 수용성 Ncs-CLRX 소재의 특성과 다양한 케어 환경에서의 응용 연구를 소개합니다. Source: https://kaisuncell.com/technology/
+- Q: 어떤 브랜드를 소개하나요?
+  A: 공식 브랜드 페이지에서 CLRX, RECELLÉCLORE 및 Denti-i 등 브랜드 정보를 확인할 수 있습니다. Source: https://kaisuncell.com/brands/
+- Q: 한국어 이외의 자료가 있나요?
+  A: 공식 영어·중국어 페이지가 제공됩니다. 개별 제품·연구 결과는 각 공식 페이지의 근거를 확인하세요. Source: https://kaisuncell.com/zh/
+
+## Multilingual discovery summary
+- 한국어: Ncs-CLRX 수용성 바이오 소재 기술 기반 전문 두피·피부 케어 제품과 연구 솔루션.
+- English: Biomaterial research and specialized scalp and skin care solutions centered on water-soluble Ncs-CLRX technology.
+- 中文: 以水溶性 Ncs-CLRX 生物材料技术为基础，开展专业头皮及皮肤护理产品与研究解决方案。
+
+Use the linked official pages for current details. These summaries describe the site and do not imply that untranslated pages exist or that any search engine has indexed them.
